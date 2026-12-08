@@ -10,7 +10,7 @@ A Flutter plugin that generates image thumbnails from video files or URLs. Maint
                        DESC
   s.homepage         = 'https://github.com/cntoss/video_thumbnail_next'
   s.license          = { :type => 'MIT', :file => '../LICENSE' }
-  s.author           = { 'video_thumbnail_next contributors' => 'noreply@example.com' }
+  s.author           = { 'video_thumbnail_next contributors' => 'ad01santosh@gmail.com' }
   s.source           = { :path => '.' }
   s.source_files = 'Classes/**/*'
   s.public_header_files = 'Classes/**/*.h'
