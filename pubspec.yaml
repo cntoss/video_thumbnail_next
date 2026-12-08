@@ -1,0 +1,30 @@
+name: video_thumbnail_next
+description: A Flutter plugin for creating a thumbnail from a local video file or a video URL on Android and iOS. A maintained fork of video_thumbnail.
+version: 0.6.0
+repository: https://github.com/cntoss/video_thumbnail_next
+issue_tracker: https://github.com/cntoss/video_thumbnail_next/issues
+topics:
+  - video
+  - thumbnail
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.video_thumbnail_next
+        pluginClass: VideoThumbnailNextPlugin
+      ios:
+        pluginClass: VideoThumbnailNextPlugin
